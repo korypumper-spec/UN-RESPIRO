@@ -1,0 +1,6 @@
+{
+  "name": "Un Respiro",
+  "description": "Acompañamiento emocional y frases de calma sin conexión para distintas etapas del ánimo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

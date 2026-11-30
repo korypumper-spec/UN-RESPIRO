@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Un Respiro</string>
+    <string name="welcome_subtitle">Un espacio tranquilo para acompañarte según lo que sientes hoy, sin prisas y sin conexión.</string>
+    <string name="action_start">Comenzar</string>
+    <string name="action_another_quote">Otra frase</string>
+    <string name="action_save_favorite">Guardar en favoritos</string>
+    <string name="action_saved_favorite">Guardada en favoritos</string>
+    <string name="action_share">Compartir</string>
+    <string name="action_back">Volver</string>
+    <string name="action_need_support">Necesito apoyo</string>
+    <string name="nav_home">Inicio</string>
+    <string name="nav_favorites">Favoritos</string>
+    <string name="nav_history">Historial</string>
+    <string name="nav_help">Ayuda emocional</string>
+    <string name="nav_settings">Configuración</string>
+    <string name="linea_vida_name">Línea de la Vida (México)</string>
+    <string name="linea_vida_number">800 911 2000</string>
+    <string name="linea_vida_info">Servicio oficial y gratuito de la Secretaría de Salud (CONASAMA), disponible 24 horas los 365 días del año en todo México.</string>
+</resources>

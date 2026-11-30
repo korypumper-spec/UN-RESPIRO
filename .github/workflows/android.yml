@@ -1,0 +1,58 @@
+name: Android CI — Un Respiro
+
+on:
+  push:
+    branches: [ main, master ]
+  pull_request:
+    branches: [ main, master ]
+  workflow_dispatch:
+
+jobs:
+  build-and-test:
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up JDK 17
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+
+      - name: Setup Gradle
+        uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.10.2'
+
+      - name: Validate 1,400-quote bank integrity
+        run: |
+          python3 -c "
+          import json
+          with open('app/src/main/assets/quotes_bank.json', 'r', encoding='utf-8') as f:
+              data = json.load(f)
+          assert len(data['categories']) == 7, 'Must have 7 categories'
+          assert len(data['quotes']) == 1400, 'Must have 1400 quotes'
+          ids = [q['id'] for q in data['quotes']]
+          texts = [q['text'].strip() for q in data['quotes']]
+          assert len(set(ids)) == 1400, 'Duplicate quote IDs'
+          assert len(set(texts)) == 1400, 'Duplicate quote texts'
+          print('Verified 7 categories and 1400 unique quotes.')
+          "
+
+      - name: Run Unit Tests
+        run: gradle testDebugUnitTest --no-daemon
+
+      - name: Run Android Lint
+        run: gradle lintDebug --no-daemon
+
+      - name: Build Debug APK
+        run: gradle assembleDebug --no-daemon
+
+      - name: Upload Debug APK Artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: un-respiro-debug-apk
+          path: app/build/outputs/apk/debug/*.apk
+          if-no-files-found: error
