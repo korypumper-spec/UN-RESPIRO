@@ -9,7 +9,7 @@
     },
     {
       "id": "depresion_alegre",
-      "name": "Depresión Alegre",
+      "name": "Depresión",
       "description": "Apoyo cálido, dignidad y pasos pequeños cuando el ánimo pesa.",
       "theme": "dawn_warmth"
     },
@@ -42,6 +42,12 @@
       "name": "Ansiedad",
       "description": "Calma presente, pausas suaves, límites y apoyo paso a paso.",
       "theme": "still_water"
+    },
+    {
+      "id": "alegria",
+      "name": "Alegría",
+      "description": "Luminosidad cotidiana, entusiasmo sereno, disfrute presente y celebración sencilla.",
+      "theme": "sunlit_meadow"
     }
   ],
   "quotes": [
@@ -9844,6 +9850,1406 @@
       "text": "Que hoy elijas pasos cortos, presencia tranquila y la compañía o ayuda profesional que necesites.",
       "backgroundId": "ansiedad_agua_calma",
       "tags": "pequeños pasos,apoyo profesional"
+    },
+    {
+      "id": "alegria_001",
+      "categoryId": "alegria",
+      "text": "Permitirte disfrutar un momento bueno sin buscarle una sombra oculta también es una forma de cuidar tu corazón.",
+      "backgroundId": "alegria_sol",
+      "tags": "disfrute presente,calma"
+    },
+    {
+      "id": "alegria_002",
+      "categoryId": "alegria",
+      "text": "La alegría no siempre hace ruido; muchas veces llega como una ligereza tranquila en el pecho mientras sigues con tu día.",
+      "backgroundId": "alegria_pradera",
+      "tags": "alegría serena,vida cotidiana"
+    },
+    {
+      "id": "alegria_003",
+      "categoryId": "alegria",
+      "text": "Reír con ganas por algo sencillo le recuerda al cuerpo que el bienestar también tiene lugar aquí.",
+      "backgroundId": "alegria_luz",
+      "tags": "risa,ligereza"
+    },
+    {
+      "id": "alegria_004",
+      "categoryId": "alegria",
+      "text": "Celebrar un avance pequeño no te vuelve ingenuo; te enseña a reconocer lo que sí florece en tu vida.",
+      "backgroundId": "alegria_sol",
+      "tags": "celebración,logros"
+    },
+    {
+      "id": "alegria_005",
+      "categoryId": "alegria",
+      "text": "Hay mañanas en las que la luz entra distinto por la ventana y basta mirarla unos segundos para sentir un alivio luminoso.",
+      "backgroundId": "alegria_pradera",
+      "tags": "asombro,presente"
+    },
+    {
+      "id": "alegria_006",
+      "categoryId": "alegria",
+      "text": "Compartir una buena noticia con alguien que se alegra de verdad multiplica el calor del momento.",
+      "backgroundId": "alegria_luz",
+      "tags": "vínculos,compartir"
+    },
+    {
+      "id": "alegria_007",
+      "categoryId": "alegria",
+      "text": "No necesitas esperar a que todo esté resuelto para saborear una comida rica, una canción querida o una tarde amable.",
+      "backgroundId": "alegria_sol",
+      "tags": "disfrute presente,autocuidado"
+    },
+    {
+      "id": "alegria_008",
+      "categoryId": "alegria",
+      "text": "El entusiasmo sano nace cuando algo te despierta curiosidad sin exigirte perfección.",
+      "backgroundId": "alegria_pradera",
+      "tags": "entusiasmo,curiosidad"
+    },
+    {
+      "id": "alegria_009",
+      "categoryId": "alegria",
+      "text": "A veces la alegría cabe en una conversación sin prisa, en una caminata bajo el sol o en un abrazo que llega justo a tiempo.",
+      "backgroundId": "alegria_luz",
+      "tags": "compañía,sencillez"
+    },
+    {
+      "id": "alegria_010",
+      "categoryId": "alegria",
+      "text": "Disfrutar de tu propio bienestar hoy no borra tus etapas difíciles ni te vuelve insensible; simplemente honra lo que hoy está vivo.",
+      "backgroundId": "alegria_sol",
+      "tags": "equilibrio,alegría serena"
+    },
+    {
+      "id": "alegria_011",
+      "categoryId": "alegria",
+      "text": "Dejar espacio para el juego, el humor y la espontaneidad mantiene despierta la parte más creativa de ti.",
+      "backgroundId": "alegria_pradera",
+      "tags": "juego,creatividad"
+    },
+    {
+      "id": "alegria_012",
+      "categoryId": "alegria",
+      "text": "Cuando algo te hace sonreír de forma genuina, quédate un instante más ahí antes de pasar al siguiente pendiente.",
+      "backgroundId": "alegria_luz",
+      "tags": "atención plena,disfrute"
+    },
+    {
+      "id": "alegria_013",
+      "categoryId": "alegria",
+      "text": "La alegría serena se construye con pequeños acuerdos contigo mismo: descansar bien, moverte con gusto y rodearte de trato amable.",
+      "backgroundId": "alegria_sol",
+      "tags": "autocuidado,alegría serena"
+    },
+    {
+      "id": "alegria_014",
+      "categoryId": "alegria",
+      "text": "Sentir gusto por estar vivo en un día ordinario es una riqueza discreta que merece notarse.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vitalidad,sencillez"
+    },
+    {
+      "id": "alegria_015",
+      "categoryId": "alegria",
+      "text": "Cantar bajito mientras ordenas o cocinas transforma una tarea común en un rato propio lleno de vida.",
+      "backgroundId": "alegria_luz",
+      "tags": "vida cotidiana,música"
+    },
+    {
+      "id": "alegria_016",
+      "categoryId": "alegria",
+      "text": "No le debes explicaciones a nadie por sentir alivio, entusiasmo o ilusión en esta etapa.",
+      "backgroundId": "alegria_sol",
+      "tags": "libertad emocional,ilusión"
+    },
+    {
+      "id": "alegria_017",
+      "categoryId": "alegria",
+      "text": "La brisa tibia en el rostro y el sonido de los árboles bastan a veces para recordarte lo agradable que puede ser habitar el presente.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,presente"
+    },
+    {
+      "id": "alegria_018",
+      "categoryId": "alegria",
+      "text": "Alegrarte por lo que estás logrando con tu propio esfuerzo fortalece la confianza sin necesidad de compararte con nadie.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,autoestima"
+    },
+    {
+      "id": "alegria_019",
+      "categoryId": "alegria",
+      "text": "Hay risas compartidas que descansan el alma tanto como una noche entera de buen sueño.",
+      "backgroundId": "alegria_sol",
+      "tags": "risa,vínculos"
+    },
+    {
+      "id": "alegria_020",
+      "categoryId": "alegria",
+      "text": "Permitirte ilusionarte con un proyecto, un viaje o un encuentro le devuelve color y dirección a la rutina.",
+      "backgroundId": "alegria_pradera",
+      "tags": "ilusión,vitalidad"
+    },
+    {
+      "id": "alegria_021",
+      "categoryId": "alegria",
+      "text": "La alegría auténtica respeta tus límites: no te pide desgastarte para demostrar felicidad ante los demás.",
+      "backgroundId": "alegria_luz",
+      "tags": "límites,autenticidad"
+    },
+    {
+      "id": "alegria_022",
+      "categoryId": "alegria",
+      "text": "Saborear el primer sorbo de tu bebida favorita con calma puede abrir el día con una nota luminosa.",
+      "backgroundId": "alegria_sol",
+      "tags": "sencillez,presente"
+    },
+    {
+      "id": "alegria_023",
+      "categoryId": "alegria",
+      "text": "Ver crecer algo que cuidaste —una planta, una habilidad, una amistad— regala una satisfacción profunda y serena.",
+      "backgroundId": "alegria_pradera",
+      "tags": "crecimiento,satisfacción"
+    },
+    {
+      "id": "alegria_024",
+      "categoryId": "alegria",
+      "text": "Cuando el cuerpo se siente a salvo y sin prisa, la sonrisa aparece sola sin que nadie tenga que forzarla.",
+      "backgroundId": "alegria_luz",
+      "tags": "calma,autenticidad"
+    },
+    {
+      "id": "alegria_025",
+      "categoryId": "alegria",
+      "text": "La curiosidad infantil no desaparece con los años; solo espera un rato libre de juicios para volver a asomarse.",
+      "backgroundId": "alegria_sol",
+      "tags": "curiosidad,juego"
+    },
+    {
+      "id": "alegria_026",
+      "categoryId": "alegria",
+      "text": "Celebrar a alguien que quieres con entusiasmo sincero vuelve más luminoso el vínculo entre ambos.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vínculos,celebración"
+    },
+    {
+      "id": "alegria_027",
+      "categoryId": "alegria",
+      "text": "Un buen recuerdo que nace hoy empieza simplemente prestando atención a lo agradable que está ocurriendo.",
+      "backgroundId": "alegria_luz",
+      "tags": "presente,memoria"
+    },
+    {
+      "id": "alegria_028",
+      "categoryId": "alegria",
+      "text": "Sentir energía nueva después de una temporada pesada es señal de que tu ánimo también sabe recuperarse.",
+      "backgroundId": "alegria_sol",
+      "tags": "vitalidad,esperanza"
+    },
+    {
+      "id": "alegria_029",
+      "categoryId": "alegria",
+      "text": "Bailar un par de minutos en la sala, aunque nadie te vea, libera tensión y despierta una alegría inmediata.",
+      "backgroundId": "alegria_pradera",
+      "tags": "movimiento,espontaneidad"
+    },
+    {
+      "id": "alegria_030",
+      "categoryId": "alegria",
+      "text": "La ternura hacia ti mismo vuelve más fácil disfrutar de tus días buenos sin miedo a que se acaben.",
+      "backgroundId": "alegria_luz",
+      "tags": "ternura,disfrute"
+    },
+    {
+      "id": "alegria_031",
+      "categoryId": "alegria",
+      "text": "No hace falta un motivo extraordinario para sentir contento; a veces basta haber descansado bien y tener la tarde libre.",
+      "backgroundId": "alegria_sol",
+      "tags": "sencillez,descanso"
+    },
+    {
+      "id": "alegria_032",
+      "categoryId": "alegria",
+      "text": "El asombro cabe en detalles diminutos: una nube dorada, un perro feliz en la calle o el olor de la tierra húmeda.",
+      "backgroundId": "alegria_pradera",
+      "tags": "asombro,naturaleza"
+    },
+    {
+      "id": "alegria_033",
+      "categoryId": "alegria",
+      "text": "Aprender algo solo por el gusto de descubrirlo devuelve frescura a la mente y entusiasmo al día.",
+      "backgroundId": "alegria_luz",
+      "tags": "curiosidad,aprendizaje"
+    },
+    {
+      "id": "alegria_034",
+      "categoryId": "alegria",
+      "text": "Cuando compartes mesa, risas y tiempo real con personas afines, la sensación de pertenencia se vuelve palpable.",
+      "backgroundId": "alegria_sol",
+      "tags": "pertenencia,compañía"
+    },
+    {
+      "id": "alegria_035",
+      "categoryId": "alegria",
+      "text": "Aceptar que los momentos alegres vienen y van te permite disfrutarlos plenamente mientras están aquí.",
+      "backgroundId": "alegria_pradera",
+      "tags": "aceptación,presente"
+    },
+    {
+      "id": "alegria_036",
+      "categoryId": "alegria",
+      "text": "Un gesto amable inesperado —una sonrisa sincera, una puerta sostenida, un mensaje cariñoso— ilumina horas enteras.",
+      "backgroundId": "alegria_luz",
+      "tags": "amabilidad,vínculos"
+    },
+    {
+      "id": "alegria_037",
+      "categoryId": "alegria",
+      "text": "Cuidar de tus espacios hasta que se sientan cómodos y luminosos invita a una alegría tranquila cada vez que vuelves a casa.",
+      "backgroundId": "alegria_sol",
+      "tags": "hogar,bienestar"
+    },
+    {
+      "id": "alegria_038",
+      "categoryId": "alegria",
+      "text": "La alegría también se manifiesta como paz: esa certeza serena de estar justo donde quieres estar en este momento.",
+      "backgroundId": "alegria_pradera",
+      "tags": "alegría serena,calma"
+    },
+    {
+      "id": "alegria_039",
+      "categoryId": "alegria",
+      "text": "Permitirte celebrar tus propios cumpleaños, avances o metas discretas reafirma que tu historia merece fiesta y cariño.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,autoestima"
+    },
+    {
+      "id": "alegria_040",
+      "categoryId": "alegria",
+      "text": "Jugar sin preocuparte por el resultado devuelve ligereza a una mente acostumbrada a medirlo todo.",
+      "backgroundId": "alegria_sol",
+      "tags": "juego,ligereza"
+    },
+    {
+      "id": "alegria_041",
+      "categoryId": "alegria",
+      "text": "Hay tardes doradas que parecen hechas para caminar sin rumbo fijo y agradecer en silencio la claridad del cielo.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,paseo"
+    },
+    {
+      "id": "alegria_042",
+      "categoryId": "alegria",
+      "text": "Escuchar una melodía que te trae buenos momentos despierta de inmediato una calidez familiar en el cuerpo.",
+      "backgroundId": "alegria_luz",
+      "tags": "música,recuerdos"
+    },
+    {
+      "id": "alegria_043",
+      "categoryId": "alegria",
+      "text": "Sentirte contento no significa ignorar los problemas del mundo; significa recargar fuerzas reales para habitarlo mejor.",
+      "backgroundId": "alegria_sol",
+      "tags": "equilibrio,vitalidad"
+    },
+    {
+      "id": "alegria_044",
+      "categoryId": "alegria",
+      "text": "La risa compartida con amistades de confianza disuelve tensiones que parecían imposibles de aflojar.",
+      "backgroundId": "alegria_pradera",
+      "tags": "risa,amistad"
+    },
+    {
+      "id": "alegria_045",
+      "categoryId": "alegria",
+      "text": "Darte permiso de descansar sin culpa convierte el tiempo libre en un verdadero disfrute.",
+      "backgroundId": "alegria_luz",
+      "tags": "descanso,disfrute"
+    },
+    {
+      "id": "alegria_046",
+      "categoryId": "alegria",
+      "text": "La creatividad florece con más soltura cuando haces cosas por puro gusto y no solo por obligación.",
+      "backgroundId": "alegria_sol",
+      "tags": "creatividad,entusiasmo"
+    },
+    {
+      "id": "alegria_047",
+      "categoryId": "alegria",
+      "text": "Notar cómo mejora tu ánimo tras unos minutos de sol o aire fresco te recuerda lo receptivo que es tu cuerpo a lo bueno.",
+      "backgroundId": "alegria_pradera",
+      "tags": "cuerpo,naturaleza"
+    },
+    {
+      "id": "alegria_048",
+      "categoryId": "alegria",
+      "text": "Un logro compartido sabe distinto cuando sabes que no tuviste que apagar a nadie para alcanzarlo.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,ética"
+    },
+    {
+      "id": "alegria_049",
+      "categoryId": "alegria",
+      "text": "Tener algo bonito que esperar esta semana —una película, una charla, un café— le da brillo al presente.",
+      "backgroundId": "alegria_sol",
+      "tags": "ilusión,vida cotidiana"
+    },
+    {
+      "id": "alegria_050",
+      "categoryId": "alegria",
+      "text": "La ligereza emocional llega cuando sueltas la necesidad de controlarlo todo y te dejas sorprender por un buen rato.",
+      "backgroundId": "alegria_pradera",
+      "tags": "espontaneidad,ligereza"
+    },
+    {
+      "id": "alegria_051",
+      "categoryId": "alegria",
+      "text": "Sonreírle a un recuerdo feliz mientras caminas te conecta con la continuidad amable de tu propia vida.",
+      "backgroundId": "alegria_luz",
+      "tags": "recuerdos,calidez"
+    },
+    {
+      "id": "alegria_052",
+      "categoryId": "alegria",
+      "text": "Cocinar algo con calma para ti o para alguien querido es una forma cotidiana y generosa de celebrar el día.",
+      "backgroundId": "alegria_sol",
+      "tags": "vida cotidiana,cuidado"
+    },
+    {
+      "id": "alegria_053",
+      "categoryId": "alegria",
+      "text": "El humor sano sobre los tropiezos menores te permite atravesar la jornada con menos rigidez y más ternura.",
+      "backgroundId": "alegria_pradera",
+      "tags": "humor,flexibilidad"
+    },
+    {
+      "id": "alegria_054",
+      "categoryId": "alegria",
+      "text": "Cuando descubres que ya no te duele algo que antes pesaba tanto, nace una alegría honda y silenciosa.",
+      "backgroundId": "alegria_luz",
+      "tags": "sanación,alegría serena"
+    },
+    {
+      "id": "alegria_055",
+      "categoryId": "alegria",
+      "text": "Regalarte una hora sin prisas para leer, dibujar o simplemente mirar el cielo nutre tu entusiasmo de raíz.",
+      "backgroundId": "alegria_sol",
+      "tags": "tiempo propio,calma"
+    },
+    {
+      "id": "alegria_056",
+      "categoryId": "alegria",
+      "text": "Las buenas conversaciones dejan una chispa cálida que acompaña incluso horas después de despedirse.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vínculos,compañía"
+    },
+    {
+      "id": "alegria_057",
+      "categoryId": "alegria",
+      "text": "Mereces disfrutar de los frutos de tu paciencia sin estar anticipando la siguiente preocupación.",
+      "backgroundId": "alegria_luz",
+      "tags": "disfrute presente,paciencia"
+    },
+    {
+      "id": "alegria_058",
+      "categoryId": "alegria",
+      "text": "La luz de media mañana sobre una mesa ordenada tiene una belleza sencilla capaz de serenar el ánimo.",
+      "backgroundId": "alegria_sol",
+      "tags": "sencillez,estética"
+    },
+    {
+      "id": "alegria_059",
+      "categoryId": "alegria",
+      "text": "Reencontrarte con una actividad que amabas de niño despierta un entusiasmo honesto y sin pretensiones.",
+      "backgroundId": "alegria_pradera",
+      "tags": "juego,entusiasmo"
+    },
+    {
+      "id": "alegria_060",
+      "categoryId": "alegria",
+      "text": "Celebrar la dicha de vivir un día tranquilo es tan legítimo como festejar una gran meta cumplida.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,alegría serena"
+    },
+    {
+      "id": "alegria_061",
+      "categoryId": "alegria",
+      "text": "Cuando alguien recuerda un detalle pequeño que te hace feliz, sientes el gusto luminoso de ser visto con cariño.",
+      "backgroundId": "alegria_sol",
+      "tags": "vínculos,ternura"
+    },
+    {
+      "id": "alegria_062",
+      "categoryId": "alegria",
+      "text": "Dejar que el cuerpo se estire, respire hondo y reciba el sol renueva la sensación de estar presente y vivo.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vitalidad,cuerpo"
+    },
+    {
+      "id": "alegria_063",
+      "categoryId": "alegria",
+      "text": "La alegría tranquila no busca espectáculo; se disfruta mejor en dosis reales y cercanas.",
+      "backgroundId": "alegria_luz",
+      "tags": "alegría serena,autenticidad"
+    },
+    {
+      "id": "alegria_064",
+      "categoryId": "alegria",
+      "text": "Probar un sabor nuevo, caminar por una calle distinta o cambiar la ruta de vuelta regala pequeñas chispas de novedad.",
+      "backgroundId": "alegria_sol",
+      "tags": "curiosidad,novedad"
+    },
+    {
+      "id": "alegria_065",
+      "categoryId": "alegria",
+      "text": "Sentir entusiasmo por tus propios planes es una señal saludable de vitalidad y deseo de futuro.",
+      "backgroundId": "alegria_pradera",
+      "tags": "entusiasmo,ilusión"
+    },
+    {
+      "id": "alegria_066",
+      "categoryId": "alegria",
+      "text": "Acompañar a alguien en su alegría sin envidia ni competencia convierte su logro en un festejo compartido.",
+      "backgroundId": "alegria_luz",
+      "tags": "generosidad,vínculos"
+    },
+    {
+      "id": "alegria_067",
+      "categoryId": "alegria",
+      "text": "Hay días en los que todo fluye con amabilidad y conviene recibirlos con los brazos abiertos.",
+      "backgroundId": "alegria_sol",
+      "tags": "flujo,disfrute"
+    },
+    {
+      "id": "alegria_068",
+      "categoryId": "alegria",
+      "text": "El aroma del pan recién hecho, de la lluvia o de las flores en el parque devuelve al instante a los sentidos al aquí y ahora.",
+      "backgroundId": "alegria_pradera",
+      "tags": "sentidos,presente"
+    },
+    {
+      "id": "alegria_069",
+      "categoryId": "alegria",
+      "text": "Cuidar tu sentido del humor es cuidar una puerta amable hacia el alivio cotidiano.",
+      "backgroundId": "alegria_luz",
+      "tags": "humor,bienestar"
+    },
+    {
+      "id": "alegria_070",
+      "categoryId": "alegria",
+      "text": "No necesitas ser productivo todo el tiempo para sentir que tu día valió la pena; haberlo disfrutado también cuenta.",
+      "backgroundId": "alegria_sol",
+      "tags": "disfrute,equilibrio"
+    },
+    {
+      "id": "alegria_071",
+      "categoryId": "alegria",
+      "text": "Cuando das un paseo sin mirar el reloj, el entorno empieza a revelar colores y gestos que la prisa ocultaba.",
+      "backgroundId": "alegria_pradera",
+      "tags": "paseo,asombro"
+    },
+    {
+      "id": "alegria_072",
+      "categoryId": "alegria",
+      "text": "Una caricia a tu mascota, su saludo entusiasta o su compañía serena llenan la casa de una alegría inmediata y honesta.",
+      "backgroundId": "alegria_luz",
+      "tags": "compañía,ternura"
+    },
+    {
+      "id": "alegria_073",
+      "categoryId": "alegria",
+      "text": "La felicidad cotidiana rara vez llega en grandes discursos; suele aparecer en pequeños momentos bien cuidados.",
+      "backgroundId": "alegria_sol",
+      "tags": "vida cotidiana,sencillez"
+    },
+    {
+      "id": "alegria_074",
+      "categoryId": "alegria",
+      "text": "Sentirte orgulloso de haber mantenido tu palabra contigo mismo despierta una satisfacción limpia y duradera.",
+      "backgroundId": "alegria_pradera",
+      "tags": "autoestima,satisfacción"
+    },
+    {
+      "id": "alegria_075",
+      "categoryId": "alegria",
+      "text": "Compartir música, memes o anécdotas graciosas con quienes quieres mantiene viva la complicidad diaria.",
+      "backgroundId": "alegria_luz",
+      "tags": "complicidad,risa"
+    },
+    {
+      "id": "alegria_076",
+      "categoryId": "alegria",
+      "text": "Abrir espacio para lo lúdico aunque tengas responsabilidades adultas evita que la vida se vuelva puro deber.",
+      "backgroundId": "alegria_sol",
+      "tags": "juego,equilibrio"
+    },
+    {
+      "id": "alegria_077",
+      "categoryId": "alegria",
+      "text": "La claridad del cielo después de una tormenta se parece mucho a esa calma alegre que llega tras superar un reto.",
+      "backgroundId": "alegria_pradera",
+      "tags": "calma,naturaleza"
+    },
+    {
+      "id": "alegria_078",
+      "categoryId": "alegria",
+      "text": "Permitirte disfrutar un cumplido sincero sin restarle mérito te deja recibir el cariño con naturalidad.",
+      "backgroundId": "alegria_luz",
+      "tags": "autoestima,vínculos"
+    },
+    {
+      "id": "alegria_079",
+      "categoryId": "alegria",
+      "text": "La alegría compartida en familia o con amistades elegidas crea refugios cálidos que perduran en la memoria.",
+      "backgroundId": "alegria_sol",
+      "tags": "vínculos,memoria"
+    },
+    {
+      "id": "alegria_080",
+      "categoryId": "alegria",
+      "text": "Cada pequeño proyecto terminado con calma deja una sensación grata de capacidad y avance.",
+      "backgroundId": "alegria_pradera",
+      "tags": "logros,satisfacción"
+    },
+    {
+      "id": "alegria_081",
+      "categoryId": "alegria",
+      "text": "Disfrutar de una tarde sin planes rígidos te da margen para seguir lo que hoy te despierte más gusto.",
+      "backgroundId": "alegria_luz",
+      "tags": "espontaneidad,descanso"
+    },
+    {
+      "id": "alegria_082",
+      "categoryId": "alegria",
+      "text": "Cuando miras atrás y ves cuánto aprendiste y cuánto creciste, aparece una sonrisa serena de reconocimiento.",
+      "backgroundId": "alegria_sol",
+      "tags": "crecimiento,alegría serena"
+    },
+    {
+      "id": "alegria_083",
+      "categoryId": "alegria",
+      "text": "El brillo en los ojos cuando hablas de algo que te apasiona es una de las expresiones más limpias de tu vitalidad.",
+      "backgroundId": "alegria_pradera",
+      "tags": "pasión,vitalidad"
+    },
+    {
+      "id": "alegria_084",
+      "categoryId": "alegria",
+      "text": "No temas reír fuerte en los espacios donde te sientes seguro; tu voz alegre también merece escucharse.",
+      "backgroundId": "alegria_luz",
+      "tags": "risa,libertad"
+    },
+    {
+      "id": "alegria_085",
+      "categoryId": "alegria",
+      "text": "Apreciar lo que funciona bien hoy —tu respiración, una amistad, un rato de sol— ancla el ánimo en tierra firme.",
+      "backgroundId": "alegria_sol",
+      "tags": "presente,bienestar"
+    },
+    {
+      "id": "alegria_086",
+      "categoryId": "alegria",
+      "text": "La alegría se vuelve más honda cuando convive con la honestidad y no pretende ocultar el resto de tus emociones.",
+      "backgroundId": "alegria_pradera",
+      "tags": "autenticidad,equilibrio"
+    },
+    {
+      "id": "alegria_087",
+      "categoryId": "alegria",
+      "text": "Preparar un detalle sencillo para alguien sin motivo especial regala alegría doble: al darlo y al ver su sorpresa.",
+      "backgroundId": "alegria_luz",
+      "tags": "generosidad,vínculos"
+    },
+    {
+      "id": "alegria_088",
+      "categoryId": "alegria",
+      "text": "Sentir curiosidad por el día que comienza es una forma suave y optimista de abrir la mañana.",
+      "backgroundId": "alegria_sol",
+      "tags": "mañana,curiosidad"
+    },
+    {
+      "id": "alegria_089",
+      "categoryId": "alegria",
+      "text": "Escuchar el agua correr o las aves al amanecer recuerda que el mundo sigue ofreciendo belleza gratuita cada día.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,asombro"
+    },
+    {
+      "id": "alegria_090",
+      "categoryId": "alegria",
+      "text": "Darte el gusto de usar tu ropa más cómoda o tu taza favorita hace más amables hasta los días de trabajo.",
+      "backgroundId": "alegria_luz",
+      "tags": "vida cotidiana,autocuidado"
+    },
+    {
+      "id": "alegria_091",
+      "categoryId": "alegria",
+      "text": "Cuando el cansancio cede tras un buen descanso, hasta las tareas simples se sienten más ligeras y llevaderas.",
+      "backgroundId": "alegria_sol",
+      "tags": "descanso,ligereza"
+    },
+    {
+      "id": "alegria_092",
+      "categoryId": "alegria",
+      "text": "Compartir una comida hecha sin prisa convierte una mesa ordinaria en un lugar de encuentro y calidez.",
+      "backgroundId": "alegria_pradera",
+      "tags": "encuentro,compartir"
+    },
+    {
+      "id": "alegria_093",
+      "categoryId": "alegria",
+      "text": "Aplaudir tus avances discretos —un límite puesto, una rutina cuidada, un miedo vencido— alimenta una alegría madura.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,límites"
+    },
+    {
+      "id": "alegria_094",
+      "categoryId": "alegria",
+      "text": "La sorpresa de encontrar un libro, una canción o un rincón que parece hecho para ti despierta un entusiasmo genuino.",
+      "backgroundId": "alegria_sol",
+      "tags": "asombro,descubrimiento"
+    },
+    {
+      "id": "alegria_095",
+      "categoryId": "alegria",
+      "text": "Tener momentos de calma contenta en silencio vale tanto como las celebraciones ruidosas.",
+      "backgroundId": "alegria_pradera",
+      "tags": "alegría serena,calma"
+    },
+    {
+      "id": "alegria_096",
+      "categoryId": "alegria",
+      "text": "La vitalidad no consiste en correr sin parar, sino en sentir gusto por lo que haces y lo que eres.",
+      "backgroundId": "alegria_luz",
+      "tags": "vitalidad,presencia"
+    },
+    {
+      "id": "alegria_097",
+      "categoryId": "alegria",
+      "text": "Permitirte admirar la belleza de las cosas simples entrena la mirada para descubrir más luz en el día.",
+      "backgroundId": "alegria_sol",
+      "tags": "asombro,sencillez"
+    },
+    {
+      "id": "alegria_098",
+      "categoryId": "alegria",
+      "text": "Un abrazo largo de despedida o de bienvenida nos recuerda la dicha concreta del afecto humano.",
+      "backgroundId": "alegria_pradera",
+      "tags": "afecto,vínculos"
+    },
+    {
+      "id": "alegria_099",
+      "categoryId": "alegria",
+      "text": "Cuando eliges planes que realmente disfrutas en lugar de cumplir por compromiso, tu energía se nota distinta.",
+      "backgroundId": "alegria_luz",
+      "tags": "autenticidad,elección"
+    },
+    {
+      "id": "alegria_100",
+      "categoryId": "alegria",
+      "text": "La alegría también habita en la tranquilidad de llegar a casa y saber que por hoy ya hiciste suficiente.",
+      "backgroundId": "alegria_sol",
+      "tags": "hogar,descanso"
+    },
+    {
+      "id": "alegria_101",
+      "categoryId": "alegria",
+      "text": "Ver el atardecer cambiar de color sin estar mirando el teléfono devuelve un placer antiguo y sereno.",
+      "backgroundId": "alegria_pradera",
+      "tags": "atardecer,presente"
+    },
+    {
+      "id": "alegria_102",
+      "categoryId": "alegria",
+      "text": "Guardar pequeñas notas o fotos de días luminosos crea un álbum amable al que siempre puedes volver.",
+      "backgroundId": "alegria_luz",
+      "tags": "memoria,disfrute"
+    },
+    {
+      "id": "alegria_103",
+      "categoryId": "alegria",
+      "text": "La complicidad de entenderse con alguien apenas con una mirada produce una alegría rápida e inconfundible.",
+      "backgroundId": "alegria_sol",
+      "tags": "complicidad,amistad"
+    },
+    {
+      "id": "alegria_104",
+      "categoryId": "alegria",
+      "text": "Cuidar de tus pasatiempos —aunque sean veinte minutos a la semana— mantiene encendida una fuente propia de gusto.",
+      "backgroundId": "alegria_pradera",
+      "tags": "creatividad,pasatiempos"
+    },
+    {
+      "id": "alegria_105",
+      "categoryId": "alegria",
+      "text": "Sentir paz con tus decisiones recientes deja espacio libre para disfrutar lo que sigue.",
+      "backgroundId": "alegria_luz",
+      "tags": "calma,satisfacción"
+    },
+    {
+      "id": "alegria_106",
+      "categoryId": "alegria",
+      "text": "Reírte de una ocurrencia espontánea rompe el piloto automático y te devuelve de golpe al presente.",
+      "backgroundId": "alegria_sol",
+      "tags": "risa,espontaneidad"
+    },
+    {
+      "id": "alegria_107",
+      "categoryId": "alegria",
+      "text": "La brisa fresca en una tarde calurosa es una muestra sencilla de cómo pequeños alivios traen alegría inmediata.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,alivio"
+    },
+    {
+      "id": "alegria_108",
+      "categoryId": "alegria",
+      "text": "Acompañar tu día con gestos de buen trato hacia ti mismo cambia la textura entera de la jornada.",
+      "backgroundId": "alegria_luz",
+      "tags": "autocuidado,amabilidad"
+    },
+    {
+      "id": "alegria_109",
+      "categoryId": "alegria",
+      "text": "Disfrutar de tu propia compañía mientras tomas un café o caminas por el parque es una alegría serena y libre.",
+      "backgroundId": "alegria_sol",
+      "tags": "propia compañía,calma"
+    },
+    {
+      "id": "alegria_110",
+      "categoryId": "alegria",
+      "text": "Cuando descubres que eres capaz de aprender algo que parecía difícil, surge una ilusión limpia y motivadora.",
+      "backgroundId": "alegria_pradera",
+      "tags": "aprendizaje,logros"
+    },
+    {
+      "id": "alegria_111",
+      "categoryId": "alegria",
+      "text": "Cuidar la ligereza del día también significa saber decir no a lo que te roba calma sin sentido.",
+      "backgroundId": "alegria_luz",
+      "tags": "límites,ligereza"
+    },
+    {
+      "id": "alegria_112",
+      "categoryId": "alegria",
+      "text": "Un rayo de sol tibio sobre las manos mientras trabajas o descansas puede cambiar el tono de toda la mañana.",
+      "backgroundId": "alegria_sol",
+      "tags": "sol,vida cotidiana"
+    },
+    {
+      "id": "alegria_113",
+      "categoryId": "alegria",
+      "text": "Compartir anécdotas de viajes, infancia o sueños futuros enciende conversaciones llenas de vida.",
+      "backgroundId": "alegria_pradera",
+      "tags": "conversación,ilusión"
+    },
+    {
+      "id": "alegria_114",
+      "categoryId": "alegria",
+      "text": "La alegría real no exige esconder tus días tristes; precisamente porque conoces las sombras valoras la luz.",
+      "backgroundId": "alegria_luz",
+      "tags": "autenticidad,equilibrio"
+    },
+    {
+      "id": "alegria_115",
+      "categoryId": "alegria",
+      "text": "Estrenar una libreta, ordenar un cajón o escuchar un disco entero sin interrupciones trae placeres discretos y reales.",
+      "backgroundId": "alegria_sol",
+      "tags": "sencillez,orden"
+    },
+    {
+      "id": "alegria_116",
+      "categoryId": "alegria",
+      "text": "Ver a alguien que amas sonreír con tranquilidad regala una felicidad compartida difícil de medir.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vínculos,afecto"
+    },
+    {
+      "id": "alegria_117",
+      "categoryId": "alegria",
+      "text": "Mantener un espacio semanal para hacer algo puramente divertido protege tu vitalidad frente a la rutina.",
+      "backgroundId": "alegria_luz",
+      "tags": "juego,vitalidad"
+    },
+    {
+      "id": "alegria_118",
+      "categoryId": "alegria",
+      "text": "La satisfacción de haber ayudado a alguien con un gesto concreto deja una calidez serena todo el día.",
+      "backgroundId": "alegria_sol",
+      "tags": "generosidad,satisfacción"
+    },
+    {
+      "id": "alegria_119",
+      "categoryId": "alegria",
+      "text": "Despertar sin alarma un día libre y escuchar el silencio amable de la mañana es un lujo cotidiano.",
+      "backgroundId": "alegria_pradera",
+      "tags": "descanso,mañana"
+    },
+    {
+      "id": "alegria_120",
+      "categoryId": "alegria",
+      "text": "Cuando te permites disfrutar sin medir cuánto durará, el momento se vuelve más ancho y respirable.",
+      "backgroundId": "alegria_luz",
+      "tags": "presente,disfrute"
+    },
+    {
+      "id": "alegria_121",
+      "categoryId": "alegria",
+      "text": "Las flores amarillas al borde del camino recuerdan que la vida sigue brotando incluso en terrenos sencillos.",
+      "backgroundId": "alegria_sol",
+      "tags": "naturaleza,esperanza"
+    },
+    {
+      "id": "alegria_122",
+      "categoryId": "alegria",
+      "text": "Volver a escuchar a un artista o película que marcó una buena etapa renueva la alegría sin esfuerzo.",
+      "backgroundId": "alegria_pradera",
+      "tags": "arte,recuerdos"
+    },
+    {
+      "id": "alegria_123",
+      "categoryId": "alegria",
+      "text": "Hacer espacio para la ternura y el buen humor suaviza la exigencia con la que a veces te tratas.",
+      "backgroundId": "alegria_luz",
+      "tags": "humor,ternura"
+    },
+    {
+      "id": "alegria_124",
+      "categoryId": "alegria",
+      "text": "Celebrar las pequeñas victorias semanales te recuerda que avanzar también merece reconocimiento y disfrute.",
+      "backgroundId": "alegria_sol",
+      "tags": "celebración,logros"
+    },
+    {
+      "id": "alegria_125",
+      "categoryId": "alegria",
+      "text": "La energía alegre se contagia mejor cuando es genuina, respetuosa y no presiona a nadie más.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vínculos,autenticidad"
+    },
+    {
+      "id": "alegria_126",
+      "categoryId": "alegria",
+      "text": "Caminar entre árboles o cruzar un jardín verde le ofrece al ánimo un descanso luminoso inmediato.",
+      "backgroundId": "alegria_luz",
+      "tags": "naturaleza,paseo"
+    },
+    {
+      "id": "alegria_127",
+      "categoryId": "alegria",
+      "text": "Permitirte soñar proyectos posibles con calma y entusiasmo mantiene viva la sensación de apertura.",
+      "backgroundId": "alegria_sol",
+      "tags": "ilusión,proyectos"
+    },
+    {
+      "id": "alegria_128",
+      "categoryId": "alegria",
+      "text": "Cuando una comida sale rica o una conversación fluye fácil, merece la pena notarlo y celebrarlo por dentro.",
+      "backgroundId": "alegria_pradera",
+      "tags": "sencillez,vida cotidiana"
+    },
+    {
+      "id": "alegria_129",
+      "categoryId": "alegria",
+      "text": "La alegría serena se nota en los hombros relajados, en la respiración amplia y en el gusto por estar aquí.",
+      "backgroundId": "alegria_luz",
+      "tags": "alegría serena,cuerpo"
+    },
+    {
+      "id": "alegria_130",
+      "categoryId": "alegria",
+      "text": "No postergues todo tu disfrute para unas vacaciones lejanas; hoy también caben quince minutos de verdadero gusto.",
+      "backgroundId": "alegria_sol",
+      "tags": "disfrute presente,tiempo propio"
+    },
+    {
+      "id": "alegria_131",
+      "categoryId": "alegria",
+      "text": "Encontrar belleza en la luz de la tarde sobre los edificios o los cerros vuelve más amable el regreso a casa.",
+      "backgroundId": "alegria_pradera",
+      "tags": "asombro,atardecer"
+    },
+    {
+      "id": "alegria_132",
+      "categoryId": "alegria",
+      "text": "Rodearse de personas que celebran tu autenticidad hace que tu alegría pueda expresarse sin miedo.",
+      "backgroundId": "alegria_luz",
+      "tags": "amistad,autenticidad"
+    },
+    {
+      "id": "alegria_133",
+      "categoryId": "alegria",
+      "text": "Tener curiosidad por aprender una receta, una palabra o un oficio nuevo despierta la mente con suavidad.",
+      "backgroundId": "alegria_sol",
+      "tags": "curiosidad,aprendizaje"
+    },
+    {
+      "id": "alegria_134",
+      "categoryId": "alegria",
+      "text": "Hay silencios alegres en los que dos personas simplemente están juntas, a gusto y sin necesidad de llenar el aire.",
+      "backgroundId": "alegria_pradera",
+      "tags": "compañía,calma"
+    },
+    {
+      "id": "alegria_135",
+      "categoryId": "alegria",
+      "text": "Reconocer lo que te hace bien y darte permiso de repetirlo construye bienestar duradero.",
+      "backgroundId": "alegria_luz",
+      "tags": "autocuidado,bienestar"
+    },
+    {
+      "id": "alegria_136",
+      "categoryId": "alegria",
+      "text": "La risa que aparece de pronto en medio de un día común actúa como una ventana abierta al aire limpio.",
+      "backgroundId": "alegria_sol",
+      "tags": "risa,alivio"
+    },
+    {
+      "id": "alegria_137",
+      "categoryId": "alegria",
+      "text": "Apreciar el trabajo bien hecho con tus propias manos —arreglar algo, sembrar, escribir— da una alegría muy concreta.",
+      "backgroundId": "alegria_pradera",
+      "tags": "creatividad,satisfacción"
+    },
+    {
+      "id": "alegria_138",
+      "categoryId": "alegria",
+      "text": "Dejar ir el perfeccionismo por un rato permite disfrutar mucho más del proceso y del encuentro.",
+      "backgroundId": "alegria_luz",
+      "tags": "ligereza,proceso"
+    },
+    {
+      "id": "alegria_139",
+      "categoryId": "alegria",
+      "text": "Cuando cuidas tus horarios de descanso, el cuerpo amanece más dispuesto a notar los buenos momentos.",
+      "backgroundId": "alegria_sol",
+      "tags": "descanso,vitalidad"
+    },
+    {
+      "id": "alegria_140",
+      "categoryId": "alegria",
+      "text": "Un mensaje cálido enviado sin prisa a alguien que aprecias puede encender una sonrisa en ambos lados.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vínculos,generosidad"
+    },
+    {
+      "id": "alegria_141",
+      "categoryId": "alegria",
+      "text": "La dicha sencilla de tener agua limpia, sombra fresca o una manta tibia merece saborearse sin prisa.",
+      "backgroundId": "alegria_luz",
+      "tags": "sencillez,presente"
+    },
+    {
+      "id": "alegria_142",
+      "categoryId": "alegria",
+      "text": "Sentirte libre de cambiar de opinión y elegir lo que te da paz abre espacio para una alegría más honesta.",
+      "backgroundId": "alegria_sol",
+      "tags": "libertad,autenticidad"
+    },
+    {
+      "id": "alegria_143",
+      "categoryId": "alegria",
+      "text": "Cada paso que das hacia una vida más amable contigo mismo trae momentos pequeños de alivio y contento.",
+      "backgroundId": "alegria_pradera",
+      "tags": "bienestar,calma"
+    },
+    {
+      "id": "alegria_144",
+      "categoryId": "alegria",
+      "text": "Cantar en la ducha o tararear tu canción preferida le recuerda al cuerpo su ritmo natural de disfrute.",
+      "backgroundId": "alegria_luz",
+      "tags": "música,espontaneidad"
+    },
+    {
+      "id": "alegria_145",
+      "categoryId": "alegria",
+      "text": "La luz clara de la mañana parece decirte sin prisa que hoy también puede haber algo bueno por descubrir.",
+      "backgroundId": "alegria_sol",
+      "tags": "mañana,esperanza"
+    },
+    {
+      "id": "alegria_146",
+      "categoryId": "alegria",
+      "text": "Disfrutar de una charla telefónica larga con alguien querido acorta distancias y deja el ánimo tibio.",
+      "backgroundId": "alegria_pradera",
+      "tags": "amistad,compañía"
+    },
+    {
+      "id": "alegria_147",
+      "categoryId": "alegria",
+      "text": "No minimices tus buenos momentos comparándolos con los de nadie; lo que te da paz y alegría importa tal como es.",
+      "backgroundId": "alegria_luz",
+      "tags": "autenticidad,autoestima"
+    },
+    {
+      "id": "alegria_148",
+      "categoryId": "alegria",
+      "text": "Ver jugar con libertad a los niños o a los animales recuerda la sencillez luminosa de habitar el instante.",
+      "backgroundId": "alegria_sol",
+      "tags": "juego,asombro"
+    },
+    {
+      "id": "alegria_149",
+      "categoryId": "alegria",
+      "text": "Tener un rincón con luz natural y algo vivo cerca invita a respirar con más gusto durante el día.",
+      "backgroundId": "alegria_pradera",
+      "tags": "hogar,naturaleza"
+    },
+    {
+      "id": "alegria_150",
+      "categoryId": "alegria",
+      "text": "La alegría serena crece cuando tratas tus logros cotidianos con respeto y no los das por sentados.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,alegría serena"
+    },
+    {
+      "id": "alegria_151",
+      "categoryId": "alegria",
+      "text": "Regalarte una caminata con buena música o en silencio atento convierte una pausa breve en un respiro alegre.",
+      "backgroundId": "alegria_sol",
+      "tags": "paseo,música"
+    },
+    {
+      "id": "alegria_152",
+      "categoryId": "alegria",
+      "text": "Cuando compartes un triunfo honesto con quien caminó contigo, la alegría adquiere profundidad y raíz.",
+      "backgroundId": "alegria_pradera",
+      "tags": "celebración,vínculos"
+    },
+    {
+      "id": "alegria_153",
+      "categoryId": "alegria",
+      "text": "Permitirte improvisar un plan agradable a mitad de semana rompe la monotonía sin necesidad de grandes gastos.",
+      "backgroundId": "alegria_luz",
+      "tags": "espontaneidad,sencillez"
+    },
+    {
+      "id": "alegria_154",
+      "categoryId": "alegria",
+      "text": "La sensación de haber superado algo que te inquietaba abre una claridad ligera y renovadora.",
+      "backgroundId": "alegria_sol",
+      "tags": "alivio,vitalidad"
+    },
+    {
+      "id": "alegria_155",
+      "categoryId": "alegria",
+      "text": "Apreciar el cambio de estaciones, la luz distinta de cada mes y los pequeños rituales propios nutre el ánimo.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,rituales"
+    },
+    {
+      "id": "alegria_156",
+      "categoryId": "alegria",
+      "text": "Estar presente cuando algo bonito sucede —sin intentar grabarlo todo— te deja vivirlo con todo el cuerpo.",
+      "backgroundId": "alegria_luz",
+      "tags": "disfrute presente,atención plena"
+    },
+    {
+      "id": "alegria_157",
+      "categoryId": "alegria",
+      "text": "La amistad verdadera tiene espacio tanto para el consuelo en los días nublados como para las carcajadas en los días claros.",
+      "backgroundId": "alegria_sol",
+      "tags": "amistad,risa"
+    },
+    {
+      "id": "alegria_158",
+      "categoryId": "alegria",
+      "text": "Elegir una actividad manual o creativa solo para disfrutar el tacto y los colores descansa la mente pensante.",
+      "backgroundId": "alegria_pradera",
+      "tags": "creatividad,calma"
+    },
+    {
+      "id": "alegria_159",
+      "categoryId": "alegria",
+      "text": "Mereces celebrar haber cuidado de tu salud física y emocional con constancia y cariño.",
+      "backgroundId": "alegria_luz",
+      "tags": "autocuidado,celebración"
+    },
+    {
+      "id": "alegria_160",
+      "categoryId": "alegria",
+      "text": "Cuando te despiertas con ganas de hacer algo que te entusiasma, el día entero toma un pulso amable.",
+      "backgroundId": "alegria_sol",
+      "tags": "entusiasmo,mañana"
+    },
+    {
+      "id": "alegria_161",
+      "categoryId": "alegria",
+      "text": "La alegría también se siente en la gratitud ligera por una noche tranquila y un hogar en paz.",
+      "backgroundId": "alegria_pradera",
+      "tags": "hogar,alegría serena"
+    },
+    {
+      "id": "alegria_162",
+      "categoryId": "alegria",
+      "text": "Contar una anécdota divertida y ver iluminarse los rostros alrededor es uno de los pequeños placeres de convivir.",
+      "backgroundId": "alegria_luz",
+      "tags": "convivencia,humor"
+    },
+    {
+      "id": "alegria_163",
+      "categoryId": "alegria",
+      "text": "Mantener abierta la puerta a las sorpresas amables te ayuda a recibir el día con menos rigidez.",
+      "backgroundId": "alegria_sol",
+      "tags": "apertura,espontaneidad"
+    },
+    {
+      "id": "alegria_164",
+      "categoryId": "alegria",
+      "text": "Notar el sabor fresco de una fruta de temporada o el aroma del café recién molido es una invitación directa al disfrute.",
+      "backgroundId": "alegria_pradera",
+      "tags": "sentidos,sencillez"
+    },
+    {
+      "id": "alegria_165",
+      "categoryId": "alegria",
+      "text": "Cuando cuidas tu bienestar sin olvidarte de tus límites, la alegría se siente estable y genuina.",
+      "backgroundId": "alegria_luz",
+      "tags": "límites,bienestar"
+    },
+    {
+      "id": "alegria_166",
+      "categoryId": "alegria",
+      "text": "El optimismo realista sonríe ante lo bueno de hoy sin pedirle al mundo que sea perfecto.",
+      "backgroundId": "alegria_sol",
+      "tags": "equilibrio,esperanza"
+    },
+    {
+      "id": "alegria_167",
+      "categoryId": "alegria",
+      "text": "Compartir un rato de juegos de mesa, deporte ligero o caminata en grupo despierta una alegría sana y sencilla.",
+      "backgroundId": "alegria_pradera",
+      "tags": "juego,convivencia"
+    },
+    {
+      "id": "alegria_168",
+      "categoryId": "alegria",
+      "text": "Darte permiso de celebrar pequeños cierres de etapa abre espacio emocional para disfrutar lo que viene.",
+      "backgroundId": "alegria_luz",
+      "tags": "celebración,ilusión"
+    },
+    {
+      "id": "alegria_169",
+      "categoryId": "alegria",
+      "text": "La calidez del sol de la mañana recuerda que incluso después de noches largas vuelve la claridad.",
+      "backgroundId": "alegria_sol",
+      "tags": "sol,vitalidad"
+    },
+    {
+      "id": "alegria_170",
+      "categoryId": "alegria",
+      "text": "Escuchar reír a alguien cercano desde otra habitación llena la casa de una sensación luminosa de vida.",
+      "backgroundId": "alegria_pradera",
+      "tags": "risa,hogar"
+    },
+    {
+      "id": "alegria_171",
+      "categoryId": "alegria",
+      "text": "Apreciar tu propia evolución con ternura transforma la exigencia constante en una alegría tranquila por seguir creciendo.",
+      "backgroundId": "alegria_luz",
+      "tags": "crecimiento,ternura"
+    },
+    {
+      "id": "alegria_172",
+      "categoryId": "alegria",
+      "text": "Hay días en los que todo lo que necesitas es bajar el ritmo, mirar alrededor y disfrutar el momento sin apuro.",
+      "backgroundId": "alegria_sol",
+      "tags": "calma,presente"
+    },
+    {
+      "id": "alegria_173",
+      "categoryId": "alegria",
+      "text": "Cultivar pequeños rituales alegres —una lista de canciones, una caminata dominical, un té tibio— sostiene semanas enteras.",
+      "backgroundId": "alegria_pradera",
+      "tags": "rituales,vida cotidiana"
+    },
+    {
+      "id": "alegria_174",
+      "categoryId": "alegria",
+      "text": "La alegría sana no te exige demostrar nada; simplemente se siente bien habitarla mientras acompaña tu paso.",
+      "backgroundId": "alegria_luz",
+      "tags": "autenticidad,alegría serena"
+    },
+    {
+      "id": "alegria_175",
+      "categoryId": "alegria",
+      "text": "Permitirte admirar lo que ya construiste hasta hoy regala una satisfacción serena y merecida.",
+      "backgroundId": "alegria_sol",
+      "tags": "logros,autoestima"
+    },
+    {
+      "id": "alegria_176",
+      "categoryId": "alegria",
+      "text": "Una tarde soleada, una buena historia y un lugar cómodo forman una combinación sencilla capaz de alegrar el espíritu.",
+      "backgroundId": "alegria_pradera",
+      "tags": "sencillez,descanso"
+    },
+    {
+      "id": "alegria_177",
+      "categoryId": "alegria",
+      "text": "Compartir tiempo de calidad con quienes te quieren bien alimenta una alegría profunda que no depende de grandes lujos.",
+      "backgroundId": "alegria_luz",
+      "tags": "vínculos,sencillez"
+    },
+    {
+      "id": "alegria_178",
+      "categoryId": "alegria",
+      "text": "Sentir ligereza al terminar tus pendientes y tener tiempo para ti sabe a un pequeño triunfo diario.",
+      "backgroundId": "alegria_sol",
+      "tags": "ligereza,tiempo propio"
+    },
+    {
+      "id": "alegria_179",
+      "categoryId": "alegria",
+      "text": "El verde de los árboles moviéndose con el viento bajo el cielo azul ofrece un espectáculo sereno al alcance de la mirada.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,asombro"
+    },
+    {
+      "id": "alegria_180",
+      "categoryId": "alegria",
+      "text": "Recordar con cariño a quienes te han hecho reír te conecta con una red luminosa de afectos reales.",
+      "backgroundId": "alegria_luz",
+      "tags": "afecto,memoria"
+    },
+    {
+      "id": "alegria_181",
+      "categoryId": "alegria",
+      "text": "Cuando haces espacio para lo que te entusiasma, el cuerpo recupera brillo, postura y aliento.",
+      "backgroundId": "alegria_sol",
+      "tags": "entusiasmo,vitalidad"
+    },
+    {
+      "id": "alegria_182",
+      "categoryId": "alegria",
+      "text": "No hace falta esperar una fecha marcada en el calendario para celebrar estar vivo y compartir un buen momento.",
+      "backgroundId": "alegria_pradera",
+      "tags": "celebración,presente"
+    },
+    {
+      "id": "alegria_183",
+      "categoryId": "alegria",
+      "text": "La dulzura de una conversación honesta donde ambos pueden reír y descansar deja el corazón ligero.",
+      "backgroundId": "alegria_luz",
+      "tags": "conversación,ligereza"
+    },
+    {
+      "id": "alegria_184",
+      "categoryId": "alegria",
+      "text": "Cuidar de tus pausas de ocio con el mismo respeto que tus deberes hace más habitable toda la semana.",
+      "backgroundId": "alegria_sol",
+      "tags": "equilibrio,descanso"
+    },
+    {
+      "id": "alegria_185",
+      "categoryId": "alegria",
+      "text": "Observar una puesta de sol dorada o el reflejo de la luz en el agua regala una alegría silenciosa y gratuita.",
+      "backgroundId": "alegria_pradera",
+      "tags": "atardecer,asombro"
+    },
+    {
+      "id": "alegria_186",
+      "categoryId": "alegria",
+      "text": "Sonreír cuando ves llegar a alguien que aprecias expresa sin palabras el gusto sincero de compartir la vida.",
+      "backgroundId": "alegria_luz",
+      "tags": "encuentro,afecto"
+    },
+    {
+      "id": "alegria_187",
+      "categoryId": "alegria",
+      "text": "La alegría cotidiana se vuelve más clara cuando sueltas la culpa de sentirte bien.",
+      "backgroundId": "alegria_sol",
+      "tags": "libertad emocional,disfrute"
+    },
+    {
+      "id": "alegria_188",
+      "categoryId": "alegria",
+      "text": "Probar un proyecto creativo sin miedo a equivocarte recupera la emoción pura de explorar y jugar.",
+      "backgroundId": "alegria_pradera",
+      "tags": "creatividad,juego"
+    },
+    {
+      "id": "alegria_189",
+      "categoryId": "alegria",
+      "text": "Hay jornadas en las que la calma y la alegría caminan juntas y hacen que todo pese menos.",
+      "backgroundId": "alegria_luz",
+      "tags": "alegría serena,calma"
+    },
+    {
+      "id": "alegria_190",
+      "categoryId": "alegria",
+      "text": "Celebrar con sencillez haber llegado hasta aquí te permite mirar los próximos días con ilusión serena.",
+      "backgroundId": "alegria_sol",
+      "tags": "celebración,ilusión"
+    },
+    {
+      "id": "alegria_191",
+      "categoryId": "alegria",
+      "text": "Un poco de sol en la pradera, una respiración amplia y un pensamiento amable bastan para abrir un instante luminoso.",
+      "backgroundId": "alegria_pradera",
+      "tags": "naturaleza,presente"
+    },
+    {
+      "id": "alegria_192",
+      "categoryId": "alegria",
+      "text": "Guardar momentos de risa, ternura y descanso en tu rutina diaria es cuidar de tu alegría con hechos reales.",
+      "backgroundId": "alegria_luz",
+      "tags": "autocuidado,vida cotidiana"
+    },
+    {
+      "id": "alegria_193",
+      "categoryId": "alegria",
+      "text": "Disfrutar de este respiro luminoso tal como llega es darle la bienvenida a lo bueno que hoy sí está presente.",
+      "backgroundId": "alegria_sol",
+      "tags": "disfrute presente,alegría serena"
+    },
+    {
+      "id": "alegria_194",
+      "categoryId": "alegria",
+      "text": "Permitir que una buena noticia te entusiasme sin rebajarla enseguida con dudas le da aire limpio al corazón.",
+      "backgroundId": "alegria_pradera",
+      "tags": "entusiasmo,disfrute"
+    },
+    {
+      "id": "alegria_195",
+      "categoryId": "alegria",
+      "text": "El brillo sencillo de una mañana despejada invita a caminar con paso tranquilo y mirada curiosa.",
+      "backgroundId": "alegria_luz",
+      "tags": "mañana,curiosidad"
+    },
+    {
+      "id": "alegria_196",
+      "categoryId": "alegria",
+      "text": "Celebrar a tus amistades cuando les va bien fortalece una alegría colectiva libre de comparaciones.",
+      "backgroundId": "alegria_sol",
+      "tags": "amistad,celebración"
+    },
+    {
+      "id": "alegria_197",
+      "categoryId": "alegria",
+      "text": "Encontrar gusto en cocinar, leer o arreglar tu rincón favorito convierte la rutina en territorio propio.",
+      "backgroundId": "alegria_pradera",
+      "tags": "vida cotidiana,hogar"
+    },
+    {
+      "id": "alegria_198",
+      "categoryId": "alegria",
+      "text": "Una risa inesperada con alguien querido deja el cuerpo más liviano durante toda la tarde.",
+      "backgroundId": "alegria_luz",
+      "tags": "risa,ligereza"
+    },
+    {
+      "id": "alegria_199",
+      "categoryId": "alegria",
+      "text": "Apreciar los frutos pequeños de tu constancia demuestra que el cuidado diario también sabe dar alegría.",
+      "backgroundId": "alegria_sol",
+      "tags": "logros,constancia"
+    },
+    {
+      "id": "alegria_200",
+      "categoryId": "alegria",
+      "text": "Dejar que la luz cálida del día entre en tu ánimo es recordar que el bienestar también merece espacio sin excusas.",
+      "backgroundId": "alegria_pradera",
+      "tags": "alegría serena,libertad emocional"
     }
   ]
 }

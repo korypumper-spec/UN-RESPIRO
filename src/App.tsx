@@ -302,7 +302,7 @@ export default function App() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           {categories.map((category) => (
             <button
               key={category.id}
@@ -320,7 +320,7 @@ export default function App() {
                 aria-hidden="true"
               />
               <div className="relative z-10 h-full p-5 flex flex-col justify-end">
-                <h2 className="font-display text-2xl font-semibold text-white tracking-tight drop-shadow-sm">
+                <h2 className="font-display text-xl xl:text-2xl font-semibold text-white tracking-tight drop-shadow-sm">
                   {category.name}
                 </h2>
                 <p className="mt-1.5 text-sm text-white/92 leading-snug line-clamp-2 drop-shadow-sm">

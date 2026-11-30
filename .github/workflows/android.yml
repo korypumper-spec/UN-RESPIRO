@@ -26,19 +26,19 @@ jobs:
         with:
           gradle-version: '8.10.2'
 
-      - name: Validate 1,400-quote bank integrity
+      - name: Validate 1,600-quote bank integrity
         run: |
           python3 -c "
           import json
           with open('app/src/main/assets/quotes_bank.json', 'r', encoding='utf-8') as f:
               data = json.load(f)
-          assert len(data['categories']) == 7, 'Must have 7 categories'
-          assert len(data['quotes']) == 1400, 'Must have 1400 quotes'
+          assert len(data['categories']) == 8, 'Must have 8 categories'
+          assert len(data['quotes']) == 1600, 'Must have 1600 quotes'
           ids = [q['id'] for q in data['quotes']]
           texts = [q['text'].strip() for q in data['quotes']]
-          assert len(set(ids)) == 1400, 'Duplicate quote IDs'
-          assert len(set(texts)) == 1400, 'Duplicate quote texts'
-          print('Verified 7 categories and 1400 unique quotes.')
+          assert len(set(ids)) == 1600, 'Duplicate quote IDs'
+          assert len(set(texts)) == 1600, 'Duplicate quote texts'
+          print('Verified 8 categories and 1600 unique quotes.')
           "
 
       - name: Run Unit Tests

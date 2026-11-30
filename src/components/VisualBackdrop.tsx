@@ -7,6 +7,7 @@ const CATEGORY_IMAGE_MAP: Record<string, string> = {
   amor: '/src/assets/images/bg_amor_luz_calida_1796052329063.jpg',
   soledad: '/src/assets/images/bg_soledad_ventana_1796052328936.jpg',
   ansiedad: '/src/assets/images/bg_ansiedad_agua_calma_1796052330367.jpg',
+  alegria: '/src/assets/images/bg_alegria_sol_1796058876707.jpg',
 };
 
 const ATMOSPHERE_OVERLAYS: Record<string, string> = {
@@ -31,6 +32,9 @@ const ATMOSPHERE_OVERLAYS: Record<string, string> = {
   ansiedad_agua_calma: 'from-[#1D3B37]/38 via-[#152D2A]/52 to-[#0C1B19]/78',
   ansiedad_bosque: 'from-[#1E3B2E]/40 via-[#162D23]/54 to-[#0C1B14]/80',
   ansiedad_brisa: 'from-[#1E3840]/40 via-[#152A30]/54 to-[#0B191D]/80',
+  alegria_sol: 'from-[#4F471C]/35 via-[#3B3514]/48 to-[#221F0B]/76',
+  alegria_pradera: 'from-[#364926]/35 via-[#28371C]/48 to-[#172110]/76',
+  alegria_luz: 'from-[#5A441A]/35 via-[#423213]/48 to-[#261D0B]/76',
 };
 
 const FALLBACK_GRADIENTS: Record<string, string> = {
@@ -41,6 +45,7 @@ const FALLBACK_GRADIENTS: Record<string, string> = {
   soledad: 'from-[#4A667D] via-[#2B3F52] to-[#131E29]',
   agradecimiento: 'from-[#D9B872] via-[#7A986F] to-[#3B5237]',
   ansiedad: 'from-[#7BA8A0] via-[#44736D] to-[#203D3A]',
+  alegria: 'from-[#E9C46A] via-[#9AB56D] to-[#465E32]',
 };
 
 interface VisualBackdropProps {

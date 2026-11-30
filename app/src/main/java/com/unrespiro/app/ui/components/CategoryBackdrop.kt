@@ -65,6 +65,12 @@ object CategoryVisualMapper {
             cardGradientTop = Color(0xFF7AA79F),
             cardGradientBottom = Color(0xFF2D5954)
         )
+        "alegria" -> CategoryVisualIdentity(
+            drawableRes = R.drawable.bg_alegria_sol,
+            accentColor = Color(0xFF9C7A22),
+            cardGradientTop = Color(0xFFE9C46A),
+            cardGradientBottom = Color(0xFF465E32)
+        )
         else -> CategoryVisualIdentity(
             drawableRes = R.drawable.bg_ansiedad_agua_calma,
             accentColor = Color(0xFF3E7872),
@@ -82,6 +88,7 @@ object CategoryVisualMapper {
             backgroundId.startsWith("amor") -> R.drawable.bg_amor_luz_calida
             backgroundId.startsWith("soledad") -> R.drawable.bg_soledad_ventana
             backgroundId.startsWith("agradecimiento") -> R.drawable.bg_agradecimiento_jardin
+            backgroundId.startsWith("alegria") -> R.drawable.bg_alegria_sol
             else -> R.drawable.bg_ansiedad_agua_calma
         }
     }
@@ -102,6 +109,9 @@ object CategoryVisualMapper {
             "agradecimiento_dorado" -> Color(0x449B742E) to Color(0xAA3D2E15)
             "ansiedad_bosque" -> Color(0x402C594F) to Color(0xAA162E28)
             "ansiedad_brisa" -> Color(0x40335C67) to Color(0xAA162D33)
+            "alegria_sol" -> Color(0x3C4F471C) to Color(0xAA221F0B)
+            "alegria_pradera" -> Color(0x3C364926) to Color(0xAA172110)
+            "alegria_luz" -> Color(0x3C5A441A) to Color(0xAA261D0B)
             else -> Color(0x401D262B) to Color(0xAA11171A)
         }
     }

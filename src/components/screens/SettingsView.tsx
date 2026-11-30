@@ -233,7 +233,7 @@ export const SettingsView: React.FC<SettingsViewProps> = ({
             <h2 className="text-base font-semibold">Acerca de Un Respiro</h2>
           </div>
           <p className="text-sm text-[#535954] dark:text-[#B5BCB7] leading-relaxed">
-            Un Respiro · 7 categorías emocionales · 1,400 frases originales almacenadas localmente para lectura sin conexión.
+            Un Respiro · 8 categorías emocionales · 1,600 frases originales almacenadas localmente para lectura sin conexión.
           </p>
           <p className="text-sm text-[#535954] dark:text-[#B5BCB7] leading-relaxed">
             Esta aplicación es un espacio de acompañamiento emocional y no sustituye la atención médica ni psicológica profesional.

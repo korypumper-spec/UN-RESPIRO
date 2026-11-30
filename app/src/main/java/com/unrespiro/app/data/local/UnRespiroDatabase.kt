@@ -55,15 +55,17 @@ class QuoteDatabaseInitializer(
     private val database: UnRespiroDatabase
 ) {
     /**
-     * Idempotently ensures the database is populated with all 7 categories and 1,400 quotes,
+     * Idempotently ensures the database is populated with all 8 categories and 1,600 quotes,
      * and validates referential integrity and uniqueness without duplicating rows across restarts.
      */
     suspend fun ensureInitializedAndValidated() {
         val catCount = database.categoryDao().count()
         val quoteCount = database.quoteDao().count()
+        val depressionCategory = database.categoryDao().getById("depresion_alegre")
 
         if (catCount == QuotesBankValidator.EXPECTED_CATEGORY_COUNT &&
-            quoteCount == QuotesBankValidator.EXPECTED_TOTAL_QUOTES
+            quoteCount == QuotesBankValidator.EXPECTED_TOTAL_QUOTES &&
+            depressionCategory?.name == "Depresión"
         ) {
             return
         }
@@ -88,11 +90,11 @@ class QuoteDatabaseInitializer(
         }
 
         database.withTransaction {
-            database.categoryDao().insertAll(
-                seed.categories.map {
-                    CategoryEntity(id = it.id, name = it.name, description = it.description, theme = it.theme)
-                }
-            )
+            val categoryEntities = seed.categories.map {
+                CategoryEntity(id = it.id, name = it.name, description = it.description, theme = it.theme)
+            }
+            database.categoryDao().insertAll(categoryEntities)
+            database.categoryDao().updateAll(categoryEntities)
             database.quoteDao().insertAll(
                 seed.quotes.map {
                     QuoteEntity(

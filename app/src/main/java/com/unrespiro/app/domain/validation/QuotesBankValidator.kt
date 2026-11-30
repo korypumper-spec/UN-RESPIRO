@@ -9,9 +9,9 @@ data class ValidationReport(
 )
 
 object QuotesBankValidator {
-    const val EXPECTED_CATEGORY_COUNT = 7
+    const val EXPECTED_CATEGORY_COUNT = 8
     const val EXPECTED_QUOTES_PER_CATEGORY = 200
-    const val EXPECTED_TOTAL_QUOTES = 1400
+    const val EXPECTED_TOTAL_QUOTES = 1600
 
     val VALID_BACKGROUNDS_BY_CATEGORY: Map<String, Set<String>> = mapOf(
         "tristeza" to setOf("tristeza_lluvia", "tristeza_cielo", "tristeza_valle"),
@@ -20,7 +20,8 @@ object QuotesBankValidator {
         "amor" to setOf("amor_luz_calida", "amor_durazno", "amor_rosa"),
         "soledad" to setOf("soledad_ventana", "soledad_noche", "soledad_refugio"),
         "agradecimiento" to setOf("agradecimiento_jardin", "agradecimiento_manana", "agradecimiento_dorado"),
-        "ansiedad" to setOf("ansiedad_agua_calma", "ansiedad_bosque", "ansiedad_brisa")
+        "ansiedad" to setOf("ansiedad_agua_calma", "ansiedad_bosque", "ansiedad_brisa"),
+        "alegria" to setOf("alegria_sol", "alegria_pradera", "alegria_luz")
     )
 
     fun validate(categories: List<Category>, quotes: List<Quote>): ValidationReport {

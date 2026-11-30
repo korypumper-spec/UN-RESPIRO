@@ -23,24 +23,25 @@ class QuotesBankValidationTest {
     }
 
     @Test
-    fun quotesBankContainsExact7CategoriesAnd1400UniqueValidatedQuotes() {
+    fun quotesBankContainsExact8CategoriesAnd1600UniqueValidatedQuotes() {
         val seed = QuotesBankAssetLoader.parseJson(loadQuotesBankRaw())
         val categories = seed.categories.map { Category(it.id, it.name, it.description, it.theme) }
         val quotes = seed.quotes.map { Quote(it.id, it.categoryId, it.text, it.backgroundId, it.tags) }
 
         val report = QuotesBankValidator.validate(categories, quotes)
         assertTrue("Errores de validación: ${report.errors}", report.isValid)
-        assertEquals(7, categories.size)
-        assertEquals(1400, quotes.size)
+        assertEquals(8, categories.size)
+        assertEquals(1600, quotes.size)
 
         val expectedNames = setOf(
             "Tristeza",
-            "Depresión Alegre",
+            "Depresión",
             "Melancolía",
             "Amor",
             "Soledad",
             "Agradecimiento",
-            "Ansiedad"
+            "Ansiedad",
+            "Alegría"
         )
         assertEquals(expectedNames, categories.map { it.name }.toSet())
     }

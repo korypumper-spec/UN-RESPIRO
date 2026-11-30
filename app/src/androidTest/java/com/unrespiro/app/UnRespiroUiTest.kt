@@ -26,22 +26,23 @@ class UnRespiroUiTest {
         composeRule.onNodeWithText("Un Respiro").assertIsDisplayed()
         composeRule.onNodeWithText("Comenzar").performClick()
 
-        // Verify all 7 emotional categories appear on Home
+        // Verify all 8 emotional categories appear on Home
         val categories = listOf(
             "Tristeza",
-            "Depresión Alegre",
+            "Depresión",
             "Melancolía",
             "Amor",
             "Soledad",
             "Agradecimiento",
-            "Ansiedad"
+            "Ansiedad",
+            "Alegría"
         )
         categories.forEach { name ->
             composeRule.onNodeWithText(name).performScrollTo().assertIsDisplayed()
         }
 
-        // Open Depresión Alegre and verify "Necesito apoyo" is visible
-        composeRule.onNodeWithText("Depresión Alegre").performScrollTo().performClick()
+        // Open Depresión and verify "Necesito apoyo" is visible
+        composeRule.onNodeWithText("Depresión").performScrollTo().performClick()
         composeRule.onNodeWithText("Otra frase").assertIsDisplayed()
         composeRule.onNodeWithText("Guardar en favoritos").assertIsDisplayed()
         composeRule.onNodeWithText("Necesito apoyo").assertIsDisplayed().performClick()

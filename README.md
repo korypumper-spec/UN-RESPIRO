@@ -6,15 +6,16 @@
 
 ## 1. Contenido y categorías
 
-La base de datos local incluye **7 categorías emocionales** y **1,400 frases originales en español** (exactamente **200 frases por categoría**), almacenadas localmente en `app/src/main/assets/quotes_bank.json` y cargadas de manera idempotente y validada en Room:
+La base de datos local incluye **8 categorías emocionales** y **1,600 frases originales en español** (exactamente **200 frases por categoría**), almacenadas localmente en `app/src/main/assets/quotes_bank.json` y cargadas de manera idempotente y validada en Room:
 
 1. **Tristeza** (200 frases)
-2. **Depresión Alegre** (200 frases)
+2. **Depresión** (200 frases)
 3. **Melancolía** (200 frases)
 4. **Amor** (200 frases)
 5. **Soledad** (200 frases)
 6. **Agradecimiento** (200 frases)
 7. **Ansiedad** (200 frases)
+8. **Alegría** (200 frases)
 
 Cada frase cuenta con un `backgroundId` asociado a los recursos visuales incluidos localmente en `app/src/main/res/drawable-nodpi/` y `app/src/main/res/drawable/`.
 
@@ -32,7 +33,7 @@ Cada frase cuenta con un `backgroundId` asociado a los recursos visuales incluid
     └── src/
         ├── main/
         │   ├── AndroidManifest.xml        # Sin permiso INTERNET; privacidad local
-        │   ├── assets/quotes_bank.json    # 7 categorías · 1,400 frases originales
+        │   ├── assets/quotes_bank.json    # 8 categorías · 1,600 frases originales
         │   ├── res/
         │   │   ├── drawable-nodpi/        # Ilustraciones optimizadas offline
         │   │   ├── drawable/              # Vector jardín (Agradecimiento) e ícono
@@ -58,7 +59,7 @@ Cada frase cuenta con un `backgroundId` asociado a los recursos visuales incluid
         │           ├── components/ (AppLogo.kt, CategoryBackdrop.kt)
         │           ├── navigation/ (Screen.kt, UnRespiroNavHost.kt)
         │           └── screens/ (welcome, home, category, favorites, history, help, settings)
-        ├── test/java/com/unrespiro/app/   # Pruebas unitarias (validación 1,400 frases y motor aleatorio)
+        ├── test/java/com/unrespiro/app/   # Pruebas unitarias (validación 1,600 frases y motor aleatorio)
         └── androidTest/java/com/unrespiro/app/ # Pruebas Room e interfaz Compose
 ```
 
@@ -67,7 +68,7 @@ Cada frase cuenta con un `backgroundId` asociado a los recursos visuales incluid
 ## 3. Seguridad emocional y privacidad
 
 - **Sin conexión y sin recolección de datos**: No solicita permisos de ubicación, contactos ni red (`INTERNET` no declarado). Favoritos, historial y preferencias viven exclusivamente en el dispositivo y pueden borrarse desde **Configuración**.
-- **Acceso visible a «Necesito apoyo»**: Disponible directamente en **Tristeza**, **Depresión Alegre**, **Soledad** y **Ansiedad**.
+- **Acceso visible a «Necesito apoyo»**: Disponible directamente en **Tristeza**, **Depresión**, **Soledad** y **Ansiedad**.
 - **Línea de la Vida (México)**: `800 911 2000` (CONASAMA / Secretaría de Salud, gratuita y disponible 24 horas los 365 días del año). La llamada únicamente abre el marcador telefónico (`Intent.ACTION_DIAL`) mediante acción explícita de la persona usuaria.
 - **Aviso**: *Un Respiro* es una herramienta de acompañamiento emocional y **no** realiza diagnósticos ni sustituye la atención psicológica o médica profesional.
 
@@ -83,7 +84,7 @@ Cada frase cuenta con un `backgroundId` asociado a los recursos visuales incluid
 ### Comandos de compilación y pruebas
 
 ```bash
-# Validar pruebas unitarias (1,400 frases + motor aleatorio)
+# Validar pruebas unitarias (1,600 frases + motor aleatorio)
 gradle testDebugUnitTest
 
 # Ejecutar análisis estático Lint
@@ -117,7 +118,7 @@ gradle connectedDebugAndroidTest
 ## 5. Integración continua (GitHub Actions)
 
 El flujo `.github/workflows/android.yml` ejecuta automáticamente en cada `push` o `pull_request`:
-1. Verificación íntegra de `quotes_bank.json` (7 categorías y 1,400 frases únicas).
+1. Verificación íntegra de `quotes_bank.json` (8 categorías y 1,600 frases únicas).
 2. Pruebas unitarias (`testDebugUnitTest`).
 3. Android Lint (`lintDebug`).
 4. Generación y carga del artefacto `app-debug.apk`.

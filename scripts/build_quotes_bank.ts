@@ -7,6 +7,7 @@ import { AMOR_QUOTES } from '../src/data/categories/amor';
 import { SOLEDAD_QUOTES } from '../src/data/categories/soledad';
 import { AGRADECIMIENTO_QUOTES } from '../src/data/categories/agradecimiento';
 import { ANSIEDAD_QUOTES } from '../src/data/categories/ansiedad';
+import { ALEGRIA_QUOTES } from '../src/data/categories/alegria';
 
 export interface CategorySeed {
   id: string;
@@ -32,7 +33,7 @@ const categories: CategorySeed[] = [
   },
   {
     id: 'depresion_alegre',
-    name: 'Depresión Alegre',
+    name: 'Depresión',
     description: 'Apoyo cálido, dignidad y pasos pequeños cuando el ánimo pesa.',
     theme: 'dawn_warmth',
   },
@@ -66,6 +67,12 @@ const categories: CategorySeed[] = [
     description: 'Calma presente, pausas suaves, límites y apoyo paso a paso.',
     theme: 'still_water',
   },
+  {
+    id: 'alegria',
+    name: 'Alegría',
+    description: 'Luminosidad cotidiana, entusiasmo sereno, disfrute presente y celebración sencilla.',
+    theme: 'sunlit_meadow',
+  },
 ];
 
 const sourceMap = [
@@ -76,6 +83,7 @@ const sourceMap = [
   { categoryId: 'soledad', items: SOLEDAD_QUOTES, validBgs: new Set(['soledad_ventana', 'soledad_noche', 'soledad_refugio']) },
   { categoryId: 'agradecimiento', items: AGRADECIMIENTO_QUOTES, validBgs: new Set(['agradecimiento_jardin', 'agradecimiento_manana', 'agradecimiento_dorado']) },
   { categoryId: 'ansiedad', items: ANSIEDAD_QUOTES, validBgs: new Set(['ansiedad_agua_calma', 'ansiedad_bosque', 'ansiedad_brisa']) },
+  { categoryId: 'alegria', items: ALEGRIA_QUOTES, validBgs: new Set(['alegria_sol', 'alegria_pradera', 'alegria_luz']) },
 ];
 
 const quotes: QuoteSeed[] = [];
@@ -108,8 +116,8 @@ for (const group of sourceMap) {
   });
 }
 
-if (categories.length !== 7) throw new Error('Expected 7 categories');
-if (quotes.length !== 1400) throw new Error(`Expected 1400 quotes, got ${quotes.length}`);
+if (categories.length !== 8) throw new Error('Expected 8 categories');
+if (quotes.length !== 1600) throw new Error(`Expected 1600 quotes, got ${quotes.length}`);
 
 const payload = {
   version: 1,

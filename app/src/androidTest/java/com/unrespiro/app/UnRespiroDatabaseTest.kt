@@ -38,14 +38,14 @@ class UnRespiroDatabaseTest {
     }
 
     @Test
-    fun prepopulates1400QuotesIdempotentlyAndHandlesFavoritesAndHistory() = runBlocking {
+    fun prepopulates1600QuotesIdempotentlyAndHandlesFavoritesAndHistory() = runBlocking {
         val initializer = QuoteDatabaseInitializer(context, database)
         initializer.ensureInitializedAndValidated()
         // Second call simulates app restart and must not duplicate records
         initializer.ensureInitializedAndValidated()
 
-        assertEquals(7, database.categoryDao().count())
-        assertEquals(1400, database.quoteDao().count())
+        assertEquals(8, database.categoryDao().count())
+        assertEquals(1600, database.quoteDao().count())
 
         val firstQuote = database.quoteDao().getByCategory("tristeza").first()
         database.favoriteDao().insert(FavoriteEntity(quoteId = firstQuote.id, createdAt = 1000L))

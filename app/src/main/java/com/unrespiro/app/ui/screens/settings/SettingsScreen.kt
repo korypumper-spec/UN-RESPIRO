@@ -75,7 +75,7 @@ fun SettingsScreen(
         AlertDialog(
             onDismissRequest = { showConfirmDeleteAll = false },
             title = { Text("Eliminar todos los datos locales") },
-            text = { Text("Se borrarán tus frases favoritas, el historial y las preferencias visuales guardadas. El banco de 1,400 frases permanecerá disponible.") },
+            text = { Text("Se borrarán tus frases favoritas, el historial y las preferencias visuales guardadas. El banco de 1,600 frases permanecerá disponible.") },
             confirmButton = {
                 TextButton(
                     onClick = {
@@ -261,7 +261,7 @@ fun SettingsScreen(
                     Text("Acerca de Un Respiro", style = MaterialTheme.typography.titleMedium)
                     Spacer(modifier = Modifier.height(6.dp))
                     Text(
-                        "Versión 1.0.0 · Banco local con 7 categorías emocionales y 1,400 frases originales.",
+                        "Versión 1.0.0 · Banco local con 8 categorías emocionales y 1,600 frases originales.",
                         style = MaterialTheme.typography.bodyMedium,
                         color = MaterialTheme.colorScheme.onSurfaceVariant
                     )
